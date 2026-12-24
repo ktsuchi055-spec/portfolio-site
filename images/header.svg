@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1912.65 278.29">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_名称未設定グラデーション_318);
+        mix-blend-mode: multiply;
+      }
+
+      .cls-2 {
+        mask: url(#mask);
+      }
+
+      .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: url(#_名称未設定グラデーション_459);
+      }
+
+      .cls-5 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-6 {
+        isolation: isolate;
+      }
+
+      .cls-7 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-3" width="1912.65" height="278.29"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="cls-3" x="-6.94" width="1919.59" height="601.01"/>
+    </clipPath>
+    <linearGradient id="_名称未設定グラデーション_459" data-name="名称未設定グラデーション 459" x1="915.14" y1="17300.31" x2="915.14" y2="16952.23" gradientTransform="translate(0 17340.3776) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".02" stop-color="#f2f2f2"/>
+      <stop offset=".18" stop-color="#9d9d9d"/>
+      <stop offset=".32" stop-color="#595959"/>
+      <stop offset=".43" stop-color="#292929"/>
+      <stop offset=".52" stop-color="#0b0b0b"/>
+      <stop offset=".57" stop-color="#000"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="mask" x="-96.79" y="-15.26" width="2052.33" height="651.92" maskUnits="userSpaceOnUse">
+      <rect class="cls-4" x="-96.79" y="-7.95" width="2023.86" height="644.28"/>
+    </mask>
+    <linearGradient id="_名称未設定グラデーション_318" data-name="名称未設定グラデーション 318" x1="-31.42" y1="17029.68" x2="1931.06" y2="17029.68" gradientTransform="translate(0 17340.3776) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".23" stop-color="#def9f8"/>
+      <stop offset=".71" stop-color="#eedcee"/>
+      <stop offset=".85" stop-color="#f9d3d2"/>
+      <stop offset=".95" stop-color="#ffcfc6"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-6">
+    <g id="_レイヤー_2" data-name="レイヤー 2">
+      <g id="_レイヤー_2-2" data-name="レイヤー 2">
+        <g class="cls-7">
+          <g class="cls-5">
+            <g class="cls-2">
+              <path class="cls-1" d="M-6.94,636.65V-15.26h1962.48v651.92H-6.94ZM1001.74,584.9c-3.26,0-3.26,3.67,0,3.67s3.26-3.67,0-3.67Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
