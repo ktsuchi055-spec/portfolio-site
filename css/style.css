@@ -23,9 +23,7 @@ img {
   width: 100%;
   margin: 0 auto;
 }
-section {
-  margin: 0 30px;
-}
+
 /* animation */
 .fade-in {
   opacity: 0;
